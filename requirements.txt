@@ -1,0 +1,14 @@
+numpy
+pandas
+langchain
+pinecone-client
+flask
+sentence-transformers
+pypdf
+python-dotenv
+langchain-openai
+langchain-pinecone
+langchain-community
+openai
+
+-e .
